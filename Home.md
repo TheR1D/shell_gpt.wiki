@@ -1,5 +1,6 @@
 # Welcome to the ShellGPT wiki!  
 Welcome to the ShellGPT Wiki! Here, you can find solutions for common problems and get answers to frequently asked questions.
+<br/><br/><br/><br/>
 
 # HTTPError (500, 429, 401)
 ### HTTPError: 500+ Server Errors
@@ -20,6 +21,7 @@ CODE | OVERVIEW
 
 ### HTTPError: 401 Unauthorized
 Make sure you have valid API key `~/.config/shell-gpt/api_key.txt`.
+<br/><br/><br/><br/>
 
 # Changing API Key
 If you need to change your API key, run:
@@ -31,9 +33,9 @@ Followed by
 sgpt "anything"
 ```
 `sgpt` will ask you for new API key.
+<br/><br/><br/><br/>
 
 # FAQ
 ## Does it know how to exit vim?
 Yes it does.
-
-
+<br/><br/><br/><br/>
