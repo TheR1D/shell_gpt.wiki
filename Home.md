@@ -36,6 +36,6 @@ Make sure you have valid API key `~/.config/shell-gpt/api_key.txt`.
 <br/><br/><br/><br/>
 
 # FAQ
-## Does it know how to exit vim?
+### Does it know how to exit vim?
 Yes it does.
 <br/><br/><br/><br/>
