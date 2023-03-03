@@ -31,3 +31,9 @@ Followed by
 sgpt "anything"
 ```
 `sgpt` will ask you for new API key.
+
+# FAQ
+## Does it know how to exit vim?
+Yes it does.
+
+
