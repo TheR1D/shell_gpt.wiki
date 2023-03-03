@@ -2,6 +2,18 @@
 Welcome to the ShellGPT Wiki! Here, you can find solutions for common problems and get answers to frequently asked questions.
 <br/><br/><br/><br/>
 
+# Changing API Key
+If you need to change your API key, run:
+```bash
+rm ~/.config/shell-gpt/api_key.txt
+```
+Followed by
+```bash
+sgpt "anything"
+```
+`sgpt` will ask you for new API key.
+<br/><br/><br/><br/>
+
 # HTTPError (500, 429, 401)
 ### HTTPError: 500+ Server Errors
 Please check OpenAI's [status page](https://status.openai.com/) and make sure the API service is operational. If it is down, wait until OpenAI will solve the issue on their side.
@@ -21,18 +33,6 @@ CODE | OVERVIEW
 
 ### HTTPError: 401 Unauthorized
 Make sure you have valid API key `~/.config/shell-gpt/api_key.txt`.
-<br/><br/><br/><br/>
-
-# Changing API Key
-If you need to change your API key, run:
-```bash
-rm ~/.config/shell-gpt/api_key.txt
-```
-Followed by
-```bash
-sgpt "anything"
-```
-`sgpt` will ask you for new API key.
 <br/><br/><br/><br/>
 
 # FAQ
