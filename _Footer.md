@@ -1,1 +1,1 @@
-ShellGPT command-line tool for consulting with robots.
+ShellGPT command-line tool for consulting with 🤖
