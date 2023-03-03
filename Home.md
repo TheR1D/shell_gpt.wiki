@@ -14,7 +14,7 @@ sgpt "anything"
 `sgpt` will ask you for new API key.
 <br/><br/><br/><br/>
 
-# HTTPError (500, 429, 401)
+# HTTPErrors
 ### HTTPError: 500+ Server Errors
 Please check OpenAI's [status page](https://status.openai.com/) and make sure the API service is operational. If it is down, wait until OpenAI will solve the issue on their side.
 
