@@ -1,5 +1,5 @@
 # Welcome to the ShellGPT wiki!  
-Welcome to the ShellGPT Wiki! Here, you can find solutions for common problems and get answers to frequently asked questions.
+Here, you can find solutions for common problems and get answers to frequently asked questions.
 <br/><br/><br/><br/>
 
 # Changing API Key
