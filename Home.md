@@ -5,7 +5,7 @@ Here, you can find solutions for common problems and get answers to frequently a
 # Changing API Key
 If you need to change your API key, run:
 ```bash
-rm ~/.config/shell-gpt/api_key.txt
+rm ~/.config/shell_gpt/.sgptrc
 ```
 Followed by
 ```bash
