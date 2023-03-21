@@ -31,7 +31,7 @@ CODE | OVERVIEW
 429 - The engine is currently overloaded, please try again later | Cause: Our servers are experiencing high traffic. Solution: Please retry your requests after a brief wait.
 
 ### 401 Unauthorized
-Make sure you have valid API key `~/.config/shell-gpt/api_key.txt`.
+Make sure you have valid API key `~/.config/shell_gpt/.sgptrc`.
 <br/><br/><br/><br/>
 
 # FAQ
