@@ -19,10 +19,9 @@ sgpt "anything"
 Please check OpenAI's [status page](https://status.openai.com/) and make sure the API service is operational. If it is down, wait until OpenAI will solve the issue on their side.
 
 ### 429 Too Many Requests 
-Usually it happens because of OpenAI API limitations. You can read more about request limits [here](https://platform.openai.com/docs/guides/rate-limits/overview)
+Usually it happens during high traffic and overload on OpenAI servers, more details [here](https://platform.openai.com/docs/guides/error-codes/api-errors). It also might happen because of OpenAI API limitations. You can read more about request limits [here](https://platform.openai.com/docs/guides/rate-limits/overview)
 You can track your usage in the [dashboard](https://platform.openai.com/account/usage)
 Note that limitation applies on both [OpenAI's playground](https://platform.openai.com/playground) and this tools which is  using their API.
-Also this can happen during high traffic on OpenAI side, more details [here](https://platform.openai.com/docs/guides/error-codes/api-errors)
 
 From OpenAI documentation:
 CODE | OVERVIEW
