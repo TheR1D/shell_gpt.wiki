@@ -1,6 +1,5 @@
 # Welcome to the ShellGPT wiki!  
 Here, you can find solutions for common problems and get answers to frequently asked questions.
-<br/><br/><br/><br/>
 
 # Changing API Key
 If you need to change your API key, run:
@@ -12,7 +11,6 @@ Followed by
 sgpt "anything"
 ```
 `sgpt` will ask you for new API key.
-<br/><br/><br/><br/>
 
 # Usage without quotes
 If you would like to execute the prompt without having to add quote characters (" ") around the input text, you can add a function to your shell configuration files:
@@ -40,9 +38,7 @@ CODE | OVERVIEW
 
 ### 401 Unauthorized
 Make sure you have valid API key `~/.config/shell_gpt/.sgptrc`.
-<br/><br/><br/><br/>
 
 # FAQ
 ### Does it know how to exit vim?
 Yes it does.
-<br/><br/><br/><br/>
