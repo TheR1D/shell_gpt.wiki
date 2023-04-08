@@ -14,6 +14,14 @@ sgpt "anything"
 `sgpt` will ask you for new API key.
 <br/><br/><br/><br/>
 
+# Usage without quotes
+If you would like to execute the prompt without having to add quote characters (" ") around the input text, you can add a function to your shell configuration files:
+```shell
+function sgpt () {
+    sgpt "$*"
+}
+```
+
 # HTTPErrors
 ### 500+ Server Errors
 Please check OpenAI's [status page](https://status.openai.com/) and make sure the API service is operational. If it is down, wait until OpenAI will solve the issue on their side.
