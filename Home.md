@@ -41,7 +41,7 @@ Make sure you have valid API key `~/.config/shell_gpt/.sgptrc`.
 
 ## Socks5 proxy
 Edit client.py:
-~/.local/lib/python3.x/site-packages/sgpt$ nano client.py
+`~/.local/lib/python3.x/site-packages/sgpt$ nano client.py`
 
 By adding below code:
 ```
