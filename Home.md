@@ -1,7 +1,7 @@
 # Welcome to the ShellGPT wiki!  
 Here, you can find solutions for common problems and get answers to frequently asked questions.
 
-# Changing API Key
+## Changing API Key
 If you need to change your API key, run:
 ```bash
 rm ~/.config/shell_gpt/.sgptrc
@@ -12,7 +12,7 @@ sgpt "anything"
 ```
 `sgpt` will ask you for new API key.
 
-# Usage without quotes
+## Usage without quotes
 If you would like to execute the prompt without having to add quote characters (" ") around the input text, you can add a function to your shell configuration files:
 ```shell
 function sgpt () {
@@ -20,7 +20,7 @@ function sgpt () {
 }
 ```
 
-# HTTPErrors
+## HTTPErrors
 ### 500+ Server Errors
 Please check OpenAI's [status page](https://status.openai.com/) and make sure the API service is operational. If it is down, wait until OpenAI will solve the issue on their side.
 
@@ -39,6 +39,26 @@ CODE | OVERVIEW
 ### 401 Unauthorized
 Make sure you have valid API key `~/.config/shell_gpt/.sgptrc`.
 
-# FAQ
+## Socks5 proxy
+Edit client.py:
+~/.local/lib/python3.x/site-packages/sgpt$ nano client.py
+
+By adding below code:
+```
+import socks
+import socket
+
+# Define the proxy server URL and port number
+proxy_host = '<proxy-server-url>'
+proxy_port = <port>
+proxy_username = '<username>'
+proxy_password = '<password>'
+
+# Set up the SOCKS5 proxy with authentication
+socks.set_default_proxy(socks.SOCKS5, proxy_host, proxy_port, username=proxy_username, password=proxy_password)
+socket.socket = socks.socksocket
+```
+
+## FAQ
 ### Does it know how to exit vim?
 Yes it does.
