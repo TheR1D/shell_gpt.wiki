@@ -1,6 +1,3 @@
-# Welcome to the ShellGPT wiki!  
-Here, you can find solutions for common problems and get answers to frequently asked questions.
-
 # Changing API Key
 If you need to change your API key, run:
 ```bash
