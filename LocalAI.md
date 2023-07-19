@@ -8,7 +8,7 @@ wget https://gpt4all.io/models/ggml-gpt4all-j.bin -O models/ggml-gpt4all-j
 ```
 
 # Server
-There are multiple options to run your own [LocalAI](https://github.com/go-skynet/LocalAI) server (read LocalAI documentation for more details). In this example, we will use Docker. The -d option starts the container in detached mode.
+There are multiple options to run your own [LocalAI](https://github.com/go-skynet/LocalAI) server (read LocalAI documentation for more details). In this example, we will use Docker. Use `-d` option to start the container in detached mode.
 ```shell
 docker run -p 8080:8080 -v $PWD/models:/models -ti --rm quay.io/go-skynet/local-ai:latest --models-path /models --context-size 700 --threads 4
 ```
