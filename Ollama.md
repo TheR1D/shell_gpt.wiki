@@ -31,3 +31,6 @@ sgpt --model ollama/mistral:7b-instruct  "Who are you?"
 If you are running ShellGPT for the first time, you will be prompted for OpenAI API key. Just press `Enter` to skip this step. If you got an error you can ask ShellGPT [community](https://github.com/TheR1D/shell_gpt/discussions) for help.
 
 Now we need to change few settings in `~/.config/shell_gpt/.sgptrc`. Open the file in your editor and change `DEFAULT_MODEL` to `ollama/mistral:7b-instruct`. Also make sure that `OPENAI_USE_FUNCTIONS` is set to `false`. And that's it! Now you can use ShellGPT with Ollama backend.
+```shell
+sgpt "Hello Ollama"
+```
