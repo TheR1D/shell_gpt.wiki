@@ -25,7 +25,7 @@ ollama serve
 ## ShellGPT configuration
 Now when we have Ollama backend running we need to configure ShellGPT to use it. Check if Ollama backend is running and accessible:
 ```shell
-sgpt --model ollama/mistral:7b-instruct  "Hello World"
+sgpt --model ollama/mistral:7b-instruct  "Who are you?"
 # -> I'm ShellGPT, your OS and shell assistant...
 ```
 If you are running ShellGPT for the first time, you will be prompted for OpenAI API key. Just press `Enter` to skip this step. If you got an error you can ask ShellGPT [community](https://github.com/TheR1D/shell_gpt/discussions) for help.
