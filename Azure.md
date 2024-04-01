@@ -6,7 +6,7 @@ pip install shell-gpt[litellm]
 Make sure to enforce LiteLLM usage in your config file `~/.config/shell_gpt/.sgptrc` and set API key:
 ```text
 USE_LITELLM=true
-OPENAI_API_KEY=your_azure_key
+OPENAI_API_KEY=YOUR_AZURE_KEY
 ```
 
 After we installed LiteLLM and set it in config file, we need to add few ENV variables:
