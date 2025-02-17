@@ -25,7 +25,7 @@ ollama serve
 ## ShellGPT configuration
 Now when we have Ollama backend running we need to configure ShellGPT to use it. To communicate with local LLM backends, ShellGPT utilizes [LiteLLM](https://github.com/BerriAI/litellm). To install it run:
 ```shell
-pip install shell-gpt[litellm]
+pip install "shell-gpt[litellm]"
 ```
 Check if Ollama backend is running and accessible:
 ```shell
