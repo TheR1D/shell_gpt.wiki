@@ -12,7 +12,11 @@ irm https://ollama.com/install.ps1 | iex
 ```
 
 ## Setup
-You can use any LLM of your choice. In this example, we use `gemma4:e4b`, which requires around **10–12 GB of RAM** and offers solid performance for shell and coding tasks. Note that it is a reasoning model, so it may be slower to generate output depending on your hardware. Launch the Ollama UI and pull the `gemma4:e4b` model.
+You can use any LLM of your choice. In this example, we use `gemma4:e4b`, which requires around **10–12 GB of RAM** and offers solid performance for shell and coding tasks. Note that it is a reasoning model, so it may be slower to generate output depending on your hardware.
+Using Ollama pull gemma4:e4b:
+```shell
+ollama pull gemma4:e4b
+```
 
 ## ShellGPT configuration
 Now when we have Ollama app running we need to configure ShellGPT to use it. To communicate with local LLM backends, ShellGPT utilizes [LiteLLM](https://github.com/BerriAI/litellm). To install it run:
